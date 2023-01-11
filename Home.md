@@ -8,5 +8,6 @@ I'm interested in the **transition from matter to life**, which I believe is a c
 Contact: [t.corlett@mail.utoronto.ca](mailto:t.corlett@mail.utoronto.ca)
 
 # Journal
+[1.1-General-Course-Prep](https://github.com/bcb420-2023/Tatsuya_Corlett/wiki/1.1-General-Course-Prep)
 
 # Insights!
