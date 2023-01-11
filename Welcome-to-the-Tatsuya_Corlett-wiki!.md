@@ -1,5 +1,3 @@
-Welcome to the Tatsuya_Corlett wiki!
-
 # About Me
 I'm a **Biological Chemistry Specialist** student taking bofo courses for fun.
 This in my **final semester** of undergrad at UofT, and I'm hoping to go to **grad school** afterwards.
