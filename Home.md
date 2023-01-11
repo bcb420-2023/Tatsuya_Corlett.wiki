@@ -9,5 +9,8 @@ Contact: [t.corlett@mail.utoronto.ca](mailto:t.corlett@mail.utoronto.ca)
 
 # Journal
 [1.1-General-Course-Prep](https://github.com/bcb420-2023/Tatsuya_Corlett/wiki/1.1-General-Course-Prep)
+[1.2-R-Basics](https://github.com/bcb420-2023/Tatsuya_Corlett/wiki/1.2-R-Basics)
+[1.3-Bofo-basics](https://github.com/bcb420-2023/Tatsuya_Corlett/wiki/1.3-Bofo-basics)
+
 
 # Insights!
