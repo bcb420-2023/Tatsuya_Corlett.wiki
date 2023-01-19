@@ -16,5 +16,7 @@ Contact: [t.corlett@mail.utoronto.ca](mailto:t.corlett@mail.utoronto.ca)
 
 [1.3-Bofo-Basics](https://github.com/bcb420-2023/Tatsuya_Corlett/wiki/1.3-Bofo-Basics)
 
+[2.0-Docker-Set-Up](https://github.com/bcb420-2023/Tatsuya_Corlett/wiki/2.0-Docker-Set-Up)
+
 
 # Insights!
