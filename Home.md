@@ -18,5 +18,9 @@ Contact: [t.corlett@mail.utoronto.ca](mailto:t.corlett@mail.utoronto.ca)
 
 [2.0-Docker-Set-Up](https://github.com/bcb420-2023/Tatsuya_Corlett/wiki/2.0-Docker-Set-Up)
 
+[3.0-Expression-Data](https://github.com/bcb420-2023/Tatsuya_Corlett/wiki/3.0-Expression-Data)
+
+[3.1-Rmarkdown](https://github.com/bcb420-2023/Tatsuya_Corlett/wiki/3.1-Rmarkdown)
+
 
 # Insights!
