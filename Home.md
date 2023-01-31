@@ -16,13 +16,13 @@ Contact: [t.corlett@mail.utoronto.ca](mailto:t.corlett@mail.utoronto.ca)
 
 [1.3-Bofo-Basics](https://github.com/bcb420-2023/Tatsuya_Corlett/wiki/1.3-Bofo-Basics)
 
-[2.0-Docker-Set-Up](https://github.com/bcb420-2023/Tatsuya_Corlett/wiki/2.0-Docker-Set-Up)
+[2.1-Docker-Set-Up](https://github.com/bcb420-2023/Tatsuya_Corlett/wiki/2.1-Docker-Set-Up)
 
-[3.0-Expression-Analysis](https://github.com/bcb420-2023/Tatsuya_Corlett/wiki/3.0-Expression-Data)
+[3.1-Expression-Analysis](https://github.com/bcb420-2023/Tatsuya_Corlett/wiki/3.1-Expression-Data)
 
-[3.1-Rmarkdown](https://github.com/bcb420-2023/Tatsuya_Corlett/wiki/3.1-Rmarkdown)
+[3.2-Rmarkdown](https://github.com/bcb420-2023/Tatsuya_Corlett/wiki/3.1-Rmarkdown)
 
-[4.0-Data-Cleaning-&-Normalization](https://github.com/bcb420-2023/Tatsuya_Corlett/wiki/4.0-Data-Cleaning-&-Normalization)
+[4.1-Data-Cleaning-&-Normalization](https://github.com/bcb420-2023/Tatsuya_Corlett/wiki/4.1-Data-Cleaning-&-Normalization)
 
 
 # Insights!
