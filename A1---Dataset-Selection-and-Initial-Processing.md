@@ -5,7 +5,7 @@
 2) link to the Notebook from your Journal
 
   - Time estimated: X h; taken X h;
-  - Date started: 2023-02-02; completed: 2023-02-03
+  - Date started: 2023-02-02; completed: 2023-02-XX
 
 ## Selecting a Dataset (Not included in the actual report)
 1. native, healthy human cells
