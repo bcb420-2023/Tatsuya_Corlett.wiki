@@ -26,4 +26,6 @@ Contact: [t.corlett@mail.utoronto.ca](mailto:t.corlett@mail.utoronto.ca)
 
 # Assignments
 
+[A1](https://github.com/bcb420-2023/Tatsuya_Corlett/wiki/A1---Dataset-Selection-and-Initial-Processing)
+
 # Insights!
