@@ -96,9 +96,6 @@ p300_CBP_exp = read.delim(fnames[1],header=TRUE, check.names = FALSE)
 - edgeR::DGEList(counts = filtered_data_matrix, group = samples$cell_type)
 <img width="539" alt="Screen Shot 2023-02-12 at 23 18 22" src="https://user-images.githubusercontent.com/69564459/218369414-a3c3313b-b7ec-4a8c-b82e-b48083b1e871.png">
 
-6 - Dispersion
-- expected result
-
 ## Apply Normalization
 - the distribution looks *mostly* normal
 - d = edgeR::calcNormFactors(d)
