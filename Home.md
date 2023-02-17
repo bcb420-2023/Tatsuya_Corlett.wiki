@@ -26,6 +26,8 @@ Contact: [t.corlett@mail.utoronto.ca](mailto:t.corlett@mail.utoronto.ca)
 
 [5.1-Data-Exploration-&-ID-Mapping](https://github.com/bcb420-2023/Tatsuya_Corlett/wiki/5.1-Data-Exploration-&-ID-Mapping)
 
+[6.1--Differential-Gene-Expression-Analysis](https://github.com/bcb420-2023/Tatsuya_Corlett/wiki/6-1--Differential-Gene-Expression-Analysis)
+
 # Assignments
 
 [A1_documentation](https://github.com/bcb420-2023/Tatsuya_Corlett/wiki/A1---Dataset-Selection-and-Initial-Processing)
