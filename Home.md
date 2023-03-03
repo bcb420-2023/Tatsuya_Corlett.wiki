@@ -28,6 +28,8 @@ Contact: [t.corlett@mail.utoronto.ca](mailto:t.corlett@mail.utoronto.ca)
 
 [6.1-Differential-Gene-Expression-Analysis](https://github.com/bcb420-2023/Tatsuya_Corlett/wiki/6.1--Differential-Gene-Expression-Analysis)
 
+[6.2-Annotation-Source](https://github.com/bcb420-2023/Tatsuya_Corlett/wiki/6.2-Annotation-Source)
+
 # Assignments
 
 [A1_documentation](https://github.com/bcb420-2023/Tatsuya_Corlett/wiki/A1---Dataset-Selection-and-Initial-Processing)
