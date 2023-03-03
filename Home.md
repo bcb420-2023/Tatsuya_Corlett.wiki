@@ -16,7 +16,7 @@ Contact: [t.corlett@mail.utoronto.ca](mailto:t.corlett@mail.utoronto.ca)
 
 [1.3-Bofo-Basics](https://github.com/bcb420-2023/Tatsuya_Corlett/wiki/1.3-Bofo-Basics)
 
-[2.1-Docker-Set-Up (Homework assignment)](https://github.com/bcb420-2023/Tatsuya_Corlett/wiki/2.1-Docker-Set-Up)
+[2.1-Docker-Set-Up ---------------------- Homework assignment](https://github.com/bcb420-2023/Tatsuya_Corlett/wiki/2.1-Docker-Set-Up)
 
 [3.1-Expression-Analysis](https://github.com/bcb420-2023/Tatsuya_Corlett/wiki/3.1-Expression-Analysis)
 
@@ -28,11 +28,11 @@ Contact: [t.corlett@mail.utoronto.ca](mailto:t.corlett@mail.utoronto.ca)
 
 [6.1-Differential-Gene-Expression-Analysis](https://github.com/bcb420-2023/Tatsuya_Corlett/wiki/6.1--Differential-Gene-Expression-Analysis)
 
-[6.2-Annotation-Source (Homework assignment)](https://github.com/bcb420-2023/Tatsuya_Corlett/wiki/6.2-Annotation-Source)
+[6.2-Annotation-Source ---------------------- Homework assignment](https://github.com/bcb420-2023/Tatsuya_Corlett/wiki/6.2-Annotation-Source)
 
 [7.1-Annotation-resources-&-Preliminary-ORA](https://github.com/bcb420-2023/Tatsuya_Corlett/wiki/7.1-Annotation-resources-&-Preliminary-ORA)
 
-[7.2-g:Profiler (Homework assignment)](https://github.com/bcb420-2023/Tatsuya_Corlett/wiki/7.2-g:Profiler)
+[7.2-g:Profiler ---------------------- Homework assignment](https://github.com/bcb420-2023/Tatsuya_Corlett/wiki/7.2-g:Profiler)
 
 # Assignments
 
