@@ -34,6 +34,8 @@ Contact: [t.corlett@mail.utoronto.ca](mailto:t.corlett@mail.utoronto.ca)
 
 [7.2-g:Profiler ---------------------- Homework assignment](https://github.com/bcb420-2023/Tatsuya_Corlett/wiki/7.2-g:Profiler)
 
+[10.1-g:Recap-and-GSEA ---------------------- Homework assignment](https://github.com/bcb420-2023/Tatsuya_Corlett/wiki/10.1-Recap-and-GSEA---HW3)
+
 # Assignments
 
 [A1_documentation](https://github.com/bcb420-2023/Tatsuya_Corlett/wiki/A1---Dataset-Selection-and-Initial-Processing)
