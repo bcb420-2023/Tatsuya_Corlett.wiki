@@ -48,5 +48,7 @@ Contact: [t.corlett@mail.utoronto.ca](mailto:t.corlett@mail.utoronto.ca)
 
 [A3_documentation](https://github.com/bcb420-2023/Tatsuya_Corlett/wiki/A3-documentation)
 
+[A3_html](https://github.com/bcb420-2023/Tatsuya_Corlett/blob/main/a3/A3_tatsuya_corlett.html)
+
 # Insights!
 [XXXinformatics](https://github.com/bcb420-2023/Tatsuya_Corlett/wiki/XXXinformatics)
