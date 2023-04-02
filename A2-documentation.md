@@ -24,8 +24,12 @@ I could get similar terms regardless of which tool / annotation database I use.
 
 Also, looking specifically at genes related to the AR pathway (should be downregulated in CCS147 treatment), more of these AR genes showed up in the list of UPregulated genes with CCS147 treatment. This seems to contradict the original study, and it is unclear how this happened. 
 
+P.S. this was because the model compared Control vs. treatment, not Treatment vs. control. The direction was the opposite!
+So the results were totally expected
+
 ## Conclusion
 I was not able to obtain the expected result. Hopefully I can figure out what happened before A3.
+P.S. yes I sorted it out
 
 ## Reference
 From A2:
